@@ -1,0 +1,30 @@
+# create .gitignore
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+env/
+venv/
+
+# Test / tooling
+.pytest_cache/
+.coverage
+
+# VS Code
+.vscode/
+
+# Data / models / outputs (avoid pushing large files)
+data/
+models/
+explain/
+reports/
+
+# Byte-compiled / dist
+build/
+dist/
+"@ > .gitignore
